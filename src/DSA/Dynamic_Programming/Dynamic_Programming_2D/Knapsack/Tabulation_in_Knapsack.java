@@ -1,4 +1,4 @@
-package DSA.Dynamic_Programming.Dynamic_Programming_2D;
+package DSA.Dynamic_Programming.Dynamic_Programming_2D.Knapsack;
 
 public class Tabulation_in_Knapsack {
     static void main(String[] args) {

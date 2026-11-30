@@ -1,4 +1,4 @@
-package DSA.Dynamic_Programming.Dynamic_Programming_2D;
+package DSA.Dynamic_Programming.Dynamic_Programming_2D.Knapsack;
 //Unbounded Knapsack Problem
 public class Question17 {
     public static int profit(int i,int []wt, int[]val, int C,int[][]dp){

@@ -1,4 +1,4 @@
-package DSA.Dynamic_Programming.Dynamic_Programming_2D;
+package DSA.Dynamic_Programming.Dynamic_Programming_2D.Knapsack;
 //LeetCode 322 Coin Change
 public class Question18 {
     class Solution {

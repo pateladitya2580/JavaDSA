@@ -1,5 +1,5 @@
-package DSA.Dynamic_Programming.Dynamic_Programming_2D;
-import java.util.List;
+package DSA.Dynamic_Programming.Dynamic_Programming_2D.Knapsack;
+
 //LeetCode 494 Target Sum (0/1 knapsack )
 public class Question19 {
     class Solution {
