@@ -42,4 +42,8 @@ public class Russian_Doll_Envelopes {
             return max;
         }
     }
+
+    static void main(String[] args) {
+
+    }
 }
