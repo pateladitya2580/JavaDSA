@@ -98,3 +98,33 @@ public class Question1 {
    - k + 1 : Start of the right sub-chain right after the split at 'k'.
    =====================================================================
     */
+/*
+## MCM Recursion Flow (Partition DP)
+
+1. **Original Function Call:** Sabse pehle `Mcm(0, 3)` execute hota hai, jisme `i = 0` aur `j = 3` hota hai.
+
+2. **Loop Execution:** `for` loop ke through `k` ki different values decide hoti hain. Har `k` ek possible partition
+point represent karta hai.
+
+3. **Recursive Calls:** Har partition ke liye do recursive calls hoti hain:
+   - `Mcm(i, k)` → Left partition
+   - `Mcm(k+1, j)` → Right partition
+
+4. **i aur j ki New Values:** Recursive calls mein `k` ki value naye `j` ke roop mein aur `k+1` ki value naye `i` ke
+roop mein pass hoti hai. Is tarah problem ki range chhoti hoti jaati hai.
+
+5. **Base Case:** Ye process tab tak repeat hota hai jab tak `i == j` nahi ho jaata. Jab base case hit hota hai,
+`return 0` execute hota hai, kyunki single matrix ko multiply karne ki zarurat nahi hoti.
+
+6. **Return (Backtracking):** Base case se return hone ke baad control previous recursive function call par wapas aata
+hai. Sirf current function call terminate hoti hai, poori recursion nahi.
+
+7. **Cost Calculation:** Recursive calls se returned values ko use karke `totalCost` calculate hota hai:
+   `totalCost = Left Cost + Right Cost + Current Multiplication Cost`
+
+8. **Minimum Cost:** Har possible partition ka cost calculate hota hai aur `Math.min()` ki help se minimum cost select
+ karke `dp[i][j]` mein store kar diya jaata hai.
+
+**Important:** `k` loop ke through change hota hai, jabki `i` aur `j` recursive calls ke arguments ke through naye
+values receive karte hain. Har partition problem ko smaller subproblems mein divide karta hai.
+ */
