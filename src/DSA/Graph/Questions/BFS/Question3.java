@@ -1,4 +1,4 @@
-package DSA.Graph.Questions;
+package DSA.Graph.Questions.BFS;
 
 import java.util.ArrayList;
 import java.util.LinkedList;
